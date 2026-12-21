@@ -1,46 +1,5 @@
 {
-  "general": [
-    {
-      "headline": "HCL Technologies expands partnership with Sweden-based leading commercial vehicle manufacturer",
-      "date": "21-12-2026 18:03"
-    },
-    {
-      "headline": "Lupin gets USFDA’s approval for Vortioxetine Tablets",
-      "date": "21-12-2026 17:40"
-    },
-    {
-      "headline": "Medicamen Biotech gets nod to incorporate WOS in Namibia",
-      "date": "21-12-2026 17:12"
-    },
-    {
-      "headline": "Zaggle enters into agreement with Bajaj Capital",
-      "date": "21-12-2026 16:58"
-    },
-    {
-      "headline": "IIFL Finance raises Rs 250 crore through NCDs",
-      "date": "21-12-2026 16:45"
-    },
-    {
-      "headline": "NLC India’s arm executes power purchase agreements with GUVNL",
-      "date": "21-12-2026 16:27"
-    },
-    {
-      "headline": "RBI approves Kotak Mahindra Bank’s proposal to acquire up to 9.99% stake in IndusInd Bank",
-      "date": "21-12-2026 16:09"
-    },
-    {
-      "headline": "Prostarm Info Systems enters into agreements to strengthen BESS capabilities",
-      "date": "21-12-2026 15:58"
-    },
-    {
-      "headline": "Blue Cloud Softech Solutions signs MoU with SRM Institute of Science and Technology",
-      "date": "21-12-2026 15:47"
-    },
-    {
-      "headline": "GRSE emerges as lowest bidder for Indian Coast Guard tender",
-      "date": "21-12-2026 15:39"
-    }
-  ],
+  "general": [],
   "derivative": [
     {
       "headline": "Nifty ends lower on Monday amid rising crude oil prices",
@@ -59,5 +18,5 @@
       "date": "19-12-2026 08:50"
     }
   ],
-  "lastUpdated": "2026-12-21T12:46:44.249Z"
+  "lastUpdated": "2026-12-21T21:34:10.803Z"
 }
